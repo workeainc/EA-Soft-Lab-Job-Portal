@@ -1,0 +1,30 @@
+# EA Soft Lab Job Portal - Dependencies
+# Professional Software Development & Consulting
+
+# Core Django Framework
+Django==2.1.7
+pytz==2018.9
+
+# Static File Management
+whitenoise==4.1.2
+
+# Production Server
+gunicorn
+
+# Database (Production)
+psycopg2-binary
+
+# Environment Variables
+python-decouple
+
+# Development Tools
+django-debug-toolbar
+django-extensions
+
+# Testing
+coverage
+pytest-django
+
+# Code Quality
+flake8
+black

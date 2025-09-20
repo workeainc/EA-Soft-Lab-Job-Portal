@@ -1,0 +1,1 @@
+web: gunicorn jobs.wsgi --log-file - --name ea-soft-lab-job-portal
